@@ -26,7 +26,7 @@ I decided to reach out to a colleague of mine to talk about what could possibly 
 
 I explained to her the joy that I felt when watching customers body language go from frustrated faces and slouched shoulders to confident smiles and upright postures; and that it was something that I wanted to keep in my next role.
 
-She then told me that it sounded like I enjoyed Technical Education, and should look into the different positions that it offered _ and just like that_ I had found my next move.
+She then told me that it sounded like I enjoyed Technical Education, and should look into the different positions that it offered _and just like that_ I had found my next move.
 
 **To educate and make people feel powerful and less discouraged by the world of technology.**
 
