@@ -16,7 +16,7 @@ My road to finding out my next career move has been one that has required a lot 
 After 3 and a half years, I left my job at Apple as a Technical Expert and had no idea of what my next step would be.
 
 But, what I did know was that I wanted to:
-- Implement my journalistic writing background
+- Implement my Journalism degree ( writing / informing )
 - Knew how to troubleshoot software and hardware
 - Knew how to create and explain technical support documents 
 
