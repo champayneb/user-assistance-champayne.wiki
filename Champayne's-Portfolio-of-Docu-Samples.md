@@ -18,7 +18,7 @@ After 3 and a half years, I left my job at Apple as a Technical Expert and had n
 But, what I did know was that I had experience with:
 - Writing Concisely and Effectively,(Bachelors in Journalism)
 - Troubleshooting Software and Hardware related issues
--Technical Support/Technical Documentation
+- Technical Support/Technical Documentation
 
  I loved helping customers overcome their doubtfulness of understanding Software related issues; Especially those that deemed themselves "unteachable" or "not tech savvy enough". But I didn't know other ways for me to do so, other than in the position I had left.
 
