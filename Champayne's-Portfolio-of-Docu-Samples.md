@@ -1,3 +1,15 @@
+
+# Table of Contents
+1. [Why Technical Writing?](#Why-I-decided-to-become-a-Technical-Writer)
+2. [Where to Start](##Where-to-Start?)
+
+
+
+
+
+
+
+
 # Why I decided to become a Technical Writer
 ## Why Technical Writing?
 My road to finding out my next career move has been one that has required a lot of self reflection and patience.
