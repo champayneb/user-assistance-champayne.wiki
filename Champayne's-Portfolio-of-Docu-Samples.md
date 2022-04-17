@@ -15,7 +15,7 @@
 My road to finding out my next career move has been one that has required a lot of self reflection and patience.
 After 3 and a half years, I left my job at Apple as a Technical Expert and had no idea of what my next step would be.
 
-Luckily, what I did know was that I knew how to troubleshoot software and hardware, I knew how to create and explain technical support documents and MOST importantly, I loved helping customers overcome their doubtfulness of understanding Software related issues; Especially those that deemed themselves "unteachable" or "not tech savvy enough".
+Luckily, what I did know was that I wanted to implement my journalistic writing background, I knew how to troubleshoot software and hardware, I knew how to create and explain technical support documents, and MOST importantly, I loved helping customers overcome their doubtfulness of understanding Software related issues; Especially those that deemed themselves "unteachable" or "not tech savvy enough".
 
 I decided to reach out to a colleague of mine to talk about what could possibly be my next step. During our talk I was asked,"What about your work did you enjoy the most?" 
 
