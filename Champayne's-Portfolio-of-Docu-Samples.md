@@ -24,7 +24,7 @@ But, what I did know was that I had experience with:
 
 I decided to reach out to a colleague of mine to talk about what could possibly be my next step. During our talk I was asked," What about your work did you enjoy the most?" 
 
-I explained to her the joy that I felt when watching users change from frustrated expressions and slouched shoulders to confident smiles and upright postures, and that it was something that I wanted to keep in my next role.
+I explained to her the joy that I felt when watching customers body language go from frustrated faces and slouched shoulders to confident smiles and upright postures; and that it was something that I wanted to keep in my next role.
 
 She then told me that it sounded like I enjoyed Technical Education, and should look into the different positions that it offered _just like that_ I had found my next move.
 
