@@ -1,4 +1,4 @@
-# Why I decided to become Technical Writer
+# Why I decided to become a Technical Writer
 ## Why Technical Writing?
 My road to finding out my next career move has been one that has required a lot of self reflection and patience.
 After 3 and a half years, I left my job at Apple as a Technical Expert and had no idea of what my next step would be.
