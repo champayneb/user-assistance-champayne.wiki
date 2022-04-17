@@ -27,3 +27,5 @@ She then told me that it sounded like I enjoyed Technical Education, and should 
 
 ## Where to Start?
 ![](https://github.com/champayneb/user-assistance-champayne/blob/main/10-Tough-Interview-Questions-e1641563107682.jpg)
+
+Because the Technical Field is so broad, there are different kinds of Technical Writers. Therefore, Understanding what kind of Technical Writer you want to become is important.
