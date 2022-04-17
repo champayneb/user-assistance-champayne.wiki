@@ -23,5 +23,7 @@ This is where I realized the joy that I got from watching users change from frus
 
 She then told me that it sounded like I enjoyed Technical Education, and should look into the different positions that it offered _just like that_ I had found my next move.
 
+To educate and make people feel powerful and less discouraged by the world of technology.
+
 ## Where to Start?
 ![](https://github.com/champayneb/user-assistance-champayne/blob/main/10-Tough-Interview-Questions-e1641563107682.jpg)
