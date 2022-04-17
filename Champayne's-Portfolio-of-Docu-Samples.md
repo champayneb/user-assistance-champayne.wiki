@@ -10,3 +10,5 @@ I decided to reach out to a colleague of mine to talk about what could possibly 
 This is where I realized the joy that I got from watching users change from frustrated expressions and slouched shoulders to confident smiles and upright postures was something that I wanted to keep in my next position.
 
 She then told me that it sounded like I enjoyed Technical Education, and should look into the different positions that it offered _just like that_ I had found my next move.
+
+# Where to Start?
