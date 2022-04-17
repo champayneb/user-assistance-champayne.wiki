@@ -20,11 +20,11 @@ But, what I did know was that I wanted to:
 - Knew how to troubleshoot software and hardware
 - Knew how to create and explain technical support documents 
 
- I loved helping customers overcome their doubtfulness of understanding Software related issues; Especially those that deemed themselves "unteachable" or "not tech savvy enough". But I didn't know other ways for me to do so, other than the position I had left.
+ I loved helping customers overcome their doubtfulness of understanding Software related issues; Especially those that deemed themselves "unteachable" or "not tech savvy enough". But I didn't know other ways for me to do so, other than in the position I had left.
 
 I decided to reach out to a colleague of mine to talk about what could possibly be my next step. During our talk I was asked,"What about your work did you enjoy the most?" 
 
-This is where I realized the joy that I got from watching users change from frustrated expressions and slouched shoulders to confident smiles and upright postures was something that I wanted to keep in my next position.
+I explained to her the joy that I felt when watching users change from frustrated expressions and slouched shoulders to confident smiles and upright postures, and that it was something that I wanted to keep in my next role.
 
 She then told me that it sounded like I enjoyed Technical Education, and should look into the different positions that it offered _just like that_ I had found my next move.
 
